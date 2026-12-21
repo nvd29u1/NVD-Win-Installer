@@ -1,6 +1,6 @@
-# NVD Toolkit v17 — Cài Windows tự động (by NVD)
+# NVD Win Installer v20.2 — Cài Windows tự động (by NVD)
 
-Cài lại Windows lên ổ C: ngay từ Windows đang chạy, không cần USB. Giao diện wizard tím NVD (từ v16),
+Cài lại Windows lên ổ C: ngay từ Windows đang chạy, không cần USB. Giao diện wizard xanh lá/đen Doctor Doom, logo lợn NVD,
 luồng cài viết mới bằng Rust theo kiểu "cài Win từ HDD": WinPE chạy từ RAM disk, các ổ khác giữ nguyên.
 
 ## 5 bước
