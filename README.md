@@ -3,6 +3,8 @@
 Cài lại Windows lên ổ C: ngay từ Windows đang chạy, không cần USB. Các ổ D/E/F giữ nguyên.
 WinPE chạy từ RAM disk, giao diện xanh lá/đen Doctor Doom, logo lợn NVD, viết bằng Rust.
 
+![Màn hình cài đặt trong WinPE](docs/winpe.jpg)
+
 ## Tính năng chính
 
 - Cài từ ISO / WIM / ESD, chọn phiên bản Windows ngay trong tool
