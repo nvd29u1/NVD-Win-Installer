@@ -1,0 +1,22 @@
+[package]
+name = "nvd_toolkit"
+version = "20.2.0"
+edition = "2021"
+description = "NVD Toolkit - Cai Windows tu dong tu Windows dang chay, khong can USB (by NVD)"
+
+[[bin]]
+name = "nvd_toolkit"
+path = "src/main.rs"
+
+[[bin]]
+name = "nvd_pe_gui"
+path = "src/bin/nvd_pe_gui.rs"
+
+[dependencies]
+eframe = { version = "0.32", features = ["wgpu"] }
+egui = "0.32"
+rfd = "0.16"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_System_SystemInformation", "Win32_Storage_FileSystem", "Win32_UI_WindowsAndMessaging"] }
+
+[profile.release]
+opt-level = 2
